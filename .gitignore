@@ -8,3 +8,5 @@ coverage
 *.local
 .eslintcache
 npm-debug.log*
+.dev.vars
+.wrangler
