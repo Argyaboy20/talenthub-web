@@ -1,24 +1,59 @@
 :root {
-  /* Neutral placeholders: accent color and fonts are decided in Phase 1 */
+  /* Surface and text (dark is the public default) */
   --color-bg: #0e0f12;
   --color-surface: #16181d;
+  --color-surface-raised: #1d2027;
   --color-text: #f2f3f5;
   --color-muted: #9aa0ab;
   --color-border: #262a32;
+
+  /* Accent: editable from the admin (Appearance) later; this is the default */
   --color-accent: #c8a45c;
+  --color-on-accent: #0e0f12;
+
   --color-ok: #4ade80;
   --color-error: #f87171;
 
-  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Fonts: Editorial preset (the other two presets are added with the Appearance module) */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
+  /* Type scale */
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 3rem;
+  --lh-tight: 1.15;
+  --lh-body: 1.6;
+
+  /* Spacing */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
   --space-4: 16px;
   --space-6: 24px;
   --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
 
+  /* Shape and motion */
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 16px;
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--space-8);
+  }
 }

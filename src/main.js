@@ -1,4 +1,6 @@
 import './assets/tokens.css'
+import '@fontsource-variable/fraunces'
+import '@fontsource-variable/inter'
 import './assets/base.css'
 
 import { createApp } from 'vue'
