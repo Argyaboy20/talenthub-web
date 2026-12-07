@@ -4,9 +4,8 @@
   box-sizing: border-box;
 }
 
-html {
-  scrollbar-gutter: stable;
-}
+/* No scrollbar-gutter here: on short pages it left an empty strip beside full-width bars (admin header).
+   Scroll-locking modals will reserve the gutter themselves while they are open. */
 
 body {
   margin: 0;

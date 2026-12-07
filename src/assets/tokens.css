@@ -51,6 +51,24 @@
   --container: 1200px;
   --gutter: var(--space-4);
 }
+:root {
+  color-scheme: dark;
+}
+
+/* Admin light theme: set on <html> by AdminLayout. The public site always stays dark. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #f6f5f2;
+  --color-surface: #ffffff;
+  --color-surface-raised: #efede8;
+  --color-text: #1a1b1e;
+  --color-muted: #5f6470;
+  --color-border: #dcd9d2;
+  --color-accent: #8f6b17;
+  --color-on-accent: #ffffff;
+  --color-ok: #15803d;
+  --color-error: #b42318;
+}
 
 @media (min-width: 768px) {
   :root {
